@@ -1,0 +1,44 @@
+{
+  "name": "nuxt_template",
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@10.20.0+sha512.cf9998222162dd85864d0a8102e7892e7ba4ceadebbf5a31f9c2fce48dfce317a9c53b9f6464d1ef9042cba2e02ae02a9f7c143a2b438cd93c91840f0192b9dd",
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit --project .nuxt/tsconfig.app.json",
+    "dev": "nuxt dev",
+    "dev:dev": "nuxt dev --dotenv .env.development",
+    "dev:prod": "nuxt dev --dotenv .env.production",
+    "build": "pnpm run typecheck && nuxt build",
+    "build:dev": "nuxt build --dotenv .env.development",
+    "build:prod": "nuxt build --dotenv .env.production",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix"
+  },
+  "dependencies": {
+    "@nuxt/image": "2.0.0",
+    "@nuxtjs/color-mode": "3.5.2",
+    "@nuxtjs/i18n": "10.2.0",
+    "@nuxtjs/tailwindcss": "6.14.0",
+    "@pinia/nuxt": "^0.11.3",
+    "nuxt": "^4.2.0",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^6.2.0",
+    "@eslint-react/eslint-plugin": "^2.3.1",
+
+    "@types/node": "^24.10.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-format": "^1.0.2",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "sass-embedded": "^1.93.3",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.1.3"
+  }
+}
